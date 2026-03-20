@@ -1,7 +1,7 @@
 const addressesToUpsert = new Map()
 const email = {
-    from: { address: 'elliott@useincubate.com', name: 'Elliott Chong' },
-    to: [{ address: 'gmansoor@technologyrivers.com', name: 'Ghazenfer Mansoor' }],
+    from: { address: 'biswajitsahoo072003@gmail.com', name: 'Biswajit Sahoo' },
+    to: [{ address: 'sahoobiswajit6370@gmail.com', name: 'BISWAJIT SAHOO' }],
     cc: [],
     bcc: [],
     replyTo: [],
